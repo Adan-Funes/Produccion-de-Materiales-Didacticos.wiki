@@ -11,6 +11,6 @@ Estas fases se detallan a continuación:
 
 ![](https://www.elearningfacil.com/wp-content/uploads/ELFacil-blog-10-21-ADDIE-1.jpg)
 
-**Puede visualizar el siguiente video el cual, se elaboró con el objetivo de explicarte a detalle lo relacionado al material didáctico utilizado (Regletas de Cuisenaire y los Algeblocks).**
+**Puede visualizar el siguiente video el cual, se elaboró con el objetivo de explicarte a detalle lo relacionado al material didáctico  (Regletas de Cuisenaire y los Algeblocks).**
 [Video ](https://youtu.be/TrXHftY_joA)
 
