@@ -8,6 +8,7 @@ Estas fases se detallan a continuación:
 * Desarrollo: La creación real (producción) de los contenidos y materiales de aprendizaje basados en la fase de diseño.
 * Implementación: Ejecución y puesta en práctica de la acción formativa con el uso de los materiales didácticos con la participación de los alumnos.
 * Evaluación: Esta fase consiste en llevar a cabo la evaluación formativa de cada una de las etapas del proceso ADDIE y la evaluación acumulativa a través de pruebas específicas para analizar los resultados de la implementación de los diversos materiales.
+
 ![](https://www.elearningfacil.com/wp-content/uploads/ELFacil-blog-10-21-ADDIE-1.jpg)
 
 **Puede visualizar el siguiente video el cual, se elaboró con el objetivo de explicarte a detalle lo relacionado al material didáctico utilizado (Regletas de Cuisenaire y los Algeblocks).**
